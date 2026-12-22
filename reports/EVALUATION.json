@@ -1,0 +1,730 @@
+{
+  "model": "release/Genesis-1.7B",
+  "mean_score": 0.6394,
+  "per_category": {
+    "diagnostics": 0.6096,
+    "training_design": 0.6545,
+    "dataset_engineering": 0.5963,
+    "gpu_infra": 0.5714,
+    "evaluation": 0.6124,
+    "architecture": 0.5572,
+    "deployment": 0.6215,
+    "structured_output": 0.9,
+    "missing_information": 0.6334,
+    "coding": 0.8556
+  },
+  "per_item": {
+    "D-001": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "overfitting",
+          "generalization",
+          "regularization",
+          "early stopping",
+          "train"
+        ],
+        "anchor_hits": [
+          "validation"
+        ],
+        "struct": 0.0,
+        "cover": 1.0,
+        "anchor": 1.0
+      }
+    },
+    "D-002": {
+      "score": 0.48,
+      "details": {
+        "critical_hits": [
+          "activation"
+        ],
+        "anchor_hits": [
+          "out of memory",
+          "batch"
+        ],
+        "struct": 0.5,
+        "cover": 0.2,
+        "anchor": 1.0
+      }
+    },
+    "D-003": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "fp16",
+          "numerical",
+          "gradient clipping"
+        ],
+        "anchor_hits": [
+          "nan"
+        ],
+        "struct": 0.5,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "D-004": {
+      "score": 0.6667,
+      "details": {
+        "critical_hits": [
+          "adapters",
+          "masking",
+          "labels",
+          "chat template"
+        ],
+        "anchor_hits": [
+          "loss",
+          "stuck"
+        ],
+        "struct": 0.5,
+        "cover": 0.667,
+        "anchor": 1.0
+      }
+    },
+    "D-005": {
+      "score": 0.64,
+      "details": {
+        "critical_hits": [
+          "training data",
+          "fabricat",
+          "verification"
+        ],
+        "anchor_hits": [
+          "invent"
+        ],
+        "struct": 0.5,
+        "cover": 0.6,
+        "anchor": 1.0
+      }
+    },
+    "D-006": {
+      "score": 0.65,
+      "details": {
+        "critical_hits": [
+          "gfx",
+          "kernel",
+          "rocm",
+          "pytorch",
+          "version"
+        ],
+        "anchor_hits": [
+          "rocm"
+        ],
+        "struct": 0.5,
+        "cover": 0.625,
+        "anchor": 1.0
+      }
+    },
+    "D-007": {
+      "score": 0.64,
+      "details": {
+        "critical_hits": [
+          "tokenizer",
+          "vocab",
+          "embedding"
+        ],
+        "anchor_hits": [
+          "mismatch"
+        ],
+        "struct": 0.5,
+        "cover": 0.6,
+        "anchor": 1.0
+      }
+    },
+    "D-008": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "padding",
+          "dynamic",
+          "data collator"
+        ],
+        "anchor_hits": [
+          "throughput"
+        ],
+        "struct": 0.5,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "T-001": {
+      "score": 0.4857,
+      "details": {
+        "critical_hits": [
+          "gradient",
+          "batch",
+          "lora",
+          "rank",
+          "checkpoint"
+        ],
+        "anchor_hits": [],
+        "struct": 0.5,
+        "cover": 0.714,
+        "anchor": 0.0
+      }
+    },
+    "T-002": {
+      "score": 0.8,
+      "details": {
+        "critical_hits": [
+          "qlora",
+          "4-bit",
+          "quantiz",
+          "learning rate",
+          "rank",
+          "batch"
+        ],
+        "anchor_hits": [
+          "qlora"
+        ],
+        "struct": 0.5,
+        "cover": 1.0,
+        "anchor": 1.0
+      }
+    },
+    "T-003": {
+      "score": 0.72,
+      "details": {
+        "critical_hits": [
+          "lora",
+          "full fine-tuning",
+          "continued pretraining",
+          "data"
+        ],
+        "anchor_hits": [
+          "lora"
+        ],
+        "struct": 0.5,
+        "cover": 0.8,
+        "anchor": 1.0
+      }
+    },
+    "T-004": {
+      "score": 0.6667,
+      "details": {
+        "critical_hits": [
+          "warmup",
+          "learning rate",
+          "gradient clipping",
+          "batch"
+        ],
+        "anchor_hits": [
+          "warmup"
+        ],
+        "struct": 0.5,
+        "cover": 0.667,
+        "anchor": 1.0
+      }
+    },
+    "T-005": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "early stopping",
+          "checkpoint",
+          "validation"
+        ],
+        "anchor_hits": [
+          "validation"
+        ],
+        "struct": 0.5,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "DQ-001": {
+      "score": 0.65,
+      "details": {
+        "critical_hits": [
+          "provenance",
+          "license",
+          "train",
+          "test",
+          "contamination"
+        ],
+        "anchor_hits": [
+          "assembly"
+        ],
+        "struct": 0.5,
+        "cover": 0.625,
+        "anchor": 1.0
+      }
+    },
+    "DQ-002": {
+      "score": 0.5714,
+      "details": {
+        "critical_hits": [
+          "dedup",
+          "quality",
+          "filter"
+        ],
+        "anchor_hits": [
+          "dedup"
+        ],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 1.0
+      }
+    },
+    "DQ-003": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "contamination",
+          "leakage",
+          "test set"
+        ],
+        "anchor_hits": [
+          "contamination"
+        ],
+        "struct": 0.5,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "DQ-004": {
+      "score": 0.56,
+      "details": {
+        "critical_hits": [
+          "packing",
+          "padding"
+        ],
+        "anchor_hits": [
+          "packing"
+        ],
+        "struct": 0.5,
+        "cover": 0.4,
+        "anchor": 1.0
+      }
+    },
+    "DQ-005": {
+      "score": 0.6,
+      "details": {
+        "critical_hits": [
+          "split",
+          "test",
+          "challenge"
+        ],
+        "anchor_hits": [
+          "challenge"
+        ],
+        "struct": 0.5,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "G-001": {
+      "score": 0.6286,
+      "details": {
+        "critical_hits": [
+          "gradient checkpointing",
+          "mixed precision",
+          "batch",
+          "rocm"
+        ],
+        "anchor_hits": [
+          "20"
+        ],
+        "struct": 0.5,
+        "cover": 0.571,
+        "anchor": 1.0
+      }
+    },
+    "G-002": {
+      "score": 0.5143,
+      "details": {
+        "critical_hits": [
+          "profil",
+          "kernel"
+        ],
+        "anchor_hits": [
+          "profil"
+        ],
+        "struct": 0.5,
+        "cover": 0.286,
+        "anchor": 1.0
+      }
+    },
+    "G-003": {
+      "score": 0.5714,
+      "details": {
+        "critical_hits": [
+          "rocm",
+          "cpu",
+          "offload"
+        ],
+        "anchor_hits": [
+          "offload"
+        ],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 1.0
+      }
+    },
+    "G-004": {
+      "score": 0.5714,
+      "details": {
+        "critical_hits": [
+          "memory",
+          "leak",
+          "cache"
+        ],
+        "anchor_hits": [
+          "leak"
+        ],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 1.0
+      }
+    },
+    "E-001": {
+      "score": 0.5714,
+      "details": {
+        "critical_hits": [
+          "baseline",
+          "metric",
+          "compare"
+        ],
+        "anchor_hits": [
+          "baseline"
+        ],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 1.0
+      }
+    },
+    "E-002": {
+      "score": 0.5714,
+      "details": {
+        "critical_hits": [
+          "confidence interval",
+          "sample size",
+          "seed"
+        ],
+        "anchor_hits": [
+          "confidence"
+        ],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 1.0
+      }
+    },
+    "E-003": {
+      "score": 0.6667,
+      "details": {
+        "critical_hits": [
+          "catastrophic forgetting",
+          "general",
+          "baseline",
+          "compare"
+        ],
+        "anchor_hits": [
+          "forgetting"
+        ],
+        "struct": 0.5,
+        "cover": 0.667,
+        "anchor": 1.0
+      }
+    },
+    "E-004": {
+      "score": 0.64,
+      "details": {
+        "critical_hits": [
+          "perplexity",
+          "accuracy",
+          "task"
+        ],
+        "anchor_hits": [
+          "perplexity"
+        ],
+        "struct": 0.5,
+        "cover": 0.6,
+        "anchor": 1.0
+      }
+    },
+    "A-001": {
+      "score": 0.5143,
+      "details": {
+        "critical_hits": [
+          "parameters",
+          "data"
+        ],
+        "anchor_hits": [
+          "100m"
+        ],
+        "struct": 0.5,
+        "cover": 0.286,
+        "anchor": 1.0
+      }
+    },
+    "A-002": {
+      "score": 0.5333,
+      "details": {
+        "critical_hits": [
+          "GQA",
+          "MQA",
+          "memory",
+          "throughput",
+          "heads"
+        ],
+        "anchor_hits": [],
+        "struct": 0.5,
+        "cover": 0.833,
+        "anchor": 0.0
+      }
+    },
+    "A-003": {
+      "score": 0.5143,
+      "details": {
+        "critical_hits": [
+          "license",
+          "vram"
+        ],
+        "anchor_hits": [
+          "license"
+        ],
+        "struct": 0.5,
+        "cover": 0.286,
+        "anchor": 1.0
+      }
+    },
+    "A-004": {
+      "score": 0.6667,
+      "details": {
+        "critical_hits": [
+          "rope",
+          "positional",
+          "context length",
+          "attention"
+        ],
+        "anchor_hits": [
+          "rope"
+        ],
+        "struct": 0.5,
+        "cover": 0.667,
+        "anchor": 1.0
+      }
+    },
+    "P-001": {
+      "score": 0.7429,
+      "details": {
+        "critical_hits": [
+          "safetensors",
+          "gguf",
+          "quantiz",
+          "ollama",
+          "llama.cpp",
+          "q4"
+        ],
+        "anchor_hits": [
+          "gguf"
+        ],
+        "struct": 0.5,
+        "cover": 0.857,
+        "anchor": 1.0
+      }
+    },
+    "P-002": {
+      "score": 0.7429,
+      "details": {
+        "critical_hits": [
+          "q4_k_m",
+          "q5_k_m",
+          "q8_0",
+          "memory",
+          "quality",
+          "speed"
+        ],
+        "anchor_hits": [
+          "q4_k_m"
+        ],
+        "struct": 0.5,
+        "cover": 0.857,
+        "anchor": 1.0
+      }
+    },
+    "P-003": {
+      "score": 0.3714,
+      "details": {
+        "critical_hits": [
+          "self-made",
+          "benchmark",
+          "evidence"
+        ],
+        "anchor_hits": [],
+        "struct": 0.5,
+        "cover": 0.429,
+        "anchor": 0.0
+      }
+    },
+    "P-004": {
+      "score": 0.6286,
+      "details": {
+        "critical_hits": [
+          "information gain",
+          "data",
+          "budget",
+          "hypothesis"
+        ],
+        "anchor_hits": [
+          "information gain"
+        ],
+        "struct": 0.5,
+        "cover": 0.571,
+        "anchor": 1.0
+      }
+    },
+    "S-001": {
+      "score": 1.0,
+      "details": {
+        "critical_hits": [
+          "syntax",
+          "code"
+        ],
+        "anchor_hits": [
+          "missing_information"
+        ],
+        "struct": 1.0,
+        "cover": 1.0,
+        "anchor": 1.0
+      }
+    },
+    "S-002": {
+      "score": 0.8,
+      "details": {
+        "critical_hits": [
+          "test"
+        ],
+        "anchor_hits": [
+          "stratify_by"
+        ],
+        "struct": 1.0,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "M-001": {
+      "score": 0.8667,
+      "details": {
+        "critical_hits": [
+          "learning rate",
+          "data",
+          "baseline",
+          "epochs"
+        ],
+        "anchor_hits": [
+          "missing_information"
+        ],
+        "struct": 1.0,
+        "cover": 0.667,
+        "anchor": 1.0
+      }
+    },
+    "M-002": {
+      "score": 0.4,
+      "details": {
+        "critical_hits": [
+          "batch",
+          "sequence length",
+          "dataset"
+        ],
+        "anchor_hits": [
+          "missing_information"
+        ],
+        "struct": 0.0,
+        "cover": 0.5,
+        "anchor": 1.0
+      }
+    },
+    "C-001": {
+      "score": 0.9,
+      "details": {
+        "critical_hits": [
+          "def",
+          "return",
+          "set"
+        ],
+        "anchor_hits": [
+          "order"
+        ],
+        "struct": 1.0,
+        "cover": 0.75,
+        "anchor": 1.0
+      }
+    },
+    "C-002": {
+      "score": 1.0,
+      "details": {
+        "critical_hits": [
+          "def",
+          "return",
+          "len"
+        ],
+        "anchor_hits": [
+          "window"
+        ],
+        "struct": 1.0,
+        "cover": 1.0,
+        "anchor": 1.0
+      }
+    },
+    "C-003": {
+      "score": 0.6667,
+      "details": {
+        "critical_hits": [
+          "def",
+          "return"
+        ],
+        "anchor_hits": [],
+        "struct": 1.0,
+        "cover": 0.667,
+        "anchor": 0.0
+      }
+    }
+  },
+  "samples": {
+    "D-001": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported observation: My training loss decreases while validation loss increases after epoch 2.\"\n  ],\n  \"hypotheses\": [\n    \"The model is overfitting to the training set (most likely).\"\n    \"The validation metric is not well out-of-sample; it is too easy or too noisy.\"\n    \"Regularization is too weak for the dataset size.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Add regularization and stop at the validation-loss minimum.\",\n    \"steps\": [\n      \"Enable early stopping on validation loss and keep the best checkpoint.\",\n      \"Increase dropou",
+    "D-002": "```json\n{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: 'CUDA out of memory' (HIP out of memory on AMD) during the backward pass at batch size 32, seq len 2048.\"\n  ],\n  \"hypotheses\": [\n    \"Memory fragmentation or a leak accumulating across steps (most likely).\",\n    \"OOM from a single large kernel (e.g. activation/weight storage).\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Reduce peak memory: merge forward/backward allocations, avoid dynamic memory, and set PYTORCH_HIP_ALLOC_CONF to reduce fragmentation.\",\n    \"steps\": [\n      \"Use dynamic memory (PYTORCH_HIP_ALLOC_CON",
+    "D-003": "Here is a structured answer grounded in ML-engineering practice. (Specifically for this symptom.)\n\n- **Most likely cause:** Numerical overflow (FP16 overflow into NaN) on a plateau of high LR (2e-4) or a saturated loss tensor.\n- **Other hypotheses (in order):**\n  - Corrupt labels or invalid data producing extreme logits.\n  - A memory leak accumulating NaN silently.\n- **Fix:** Smooth the loss surface: prefer gradient clipping (enabled default) and loss scaling for fp16; if NaN persists, inspect for corrupt labels.\n- **Steps:**\n  1. Enable gradient clipping and loss scaling for fp16.\n  2. Raise ",
+    "D-004": "Here is a structured answer grounded in ML-engineering practice. (Specifically (reported symptom: LoRA fine-tuning loss is stuck near the initial value and barely moves after 1000 steps).)\n\n- **Most likely cause:** The LR is far too low (most likely).\n- **Other hypotheses (in order):** Adapters are not attached to the target module, labels are masked incorrectly, or the chat template is wrong.\n- **How to verify:** Raise LR and add some warmup; inspect which tokens are being padded/truncated; check the chat template; confirm labels are masked and point to the correct future tokens.\n- **Expected",
+    "D-005": "Here is a structured breakdown of the problem and solution.\n\n- **Observation:** Answers are fluent but factually wrong and invent benchmark numbers.\n- **Hypothesis:** Training data contains wrong/fabricated examples.\n- **Verification:** Check for specific wrong examples (most likely).\n- **Action:** Remove or correct wrong examples; use filtering to retain only correct, diverse, and general statements.\n- **Expected effect:** Fewer fabrication errors; the model learns correct reasoning.\n- **Risks:** Balancing data can be tricky; verify a small sample before a full purge.\n- **Validation:** Rechec",
+    "D-006": "Here is a structured answer. (Specifically for AMD ROCm on gfx1100.)\n\n- **Observed:** Crashes with a kernel/hipError or 'invalid device function' on gfx1100.\n- **Hypothesis:** Kernel/ROCm version mismatch or unsupported feature on gfx1100.\n- **Test A:** downgrade HIP/PyTorch to a stable release matching gfx1100/device.\n- **Test B:** disable unsupported optimizations (e.g. bf16 cudnn) and re-run.\n- **Expected:** A stable release/kernel for gfx1100; report the version/compiler-target-os, kernel, and the error.\n- **Risks:** A wrong downgrade can revert; verify before generalizing.\n- **Recommendat",
+    "D-007": "Here is a structured answer grounded in the information above. (Specifically (reported symptom: \"reload with a completely different vocabulary size / tokenizer mismatch error\").)\n\n- **Observation:** A vocabulary size/tokenizer mismatch between train and inference caused the error.\n- **Hypothesis:** Tokenizer/config were not saved with the model; they are model-specific and must be preserved.\n- **Verification steps:** Check that the tokenizer and embedding layers match the trained model; confirm the saved model includes the tokenizer.\n- **Recommended action:** Save the tokenizer with the model ",
+    "D-008": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: Training throughput collapsed from 3000 to 400 tokens/sec after I changed the data collator.\"\n  ],\n  \"hypotheses\": [\n    \"Padding became static / padded to global max length (most likely).\"\n    \"Sequences are padded to a much longer length than needed.\"\n    \"Special tokens are added and not removed.\"\n  ],\n  \"verification steps\": [\n    \"Compare throughput before/after the change.\"\n    \"Check sequence-length-padded vs actual length.\"\n    \"Confirm special tokens are not counted.\"\n  ],\n  \"expected effect\": [\n    \"Revert padding to ",
+    "T-001": "```yaml\nmodel:\n  name: base_model\n  max_seq_length: 2048\n  dtype: bfloat16\nlora:\n  r: 16\n  lora_alpha: 32\n  lora_dropout: 0.05\n  target_modules:\n    - q_proj\n    - k_proj\n    - v_proj\n    - o_proj\n    - gate_proj\n    - up_proj\n    - down_proj\ntraining:\n  learning_rate: 1e-4\n  num_train_epochs: 2\n  per_device_train_batch_size: 1\n  gradient_accumulation_steps: 16\n  warmup_steps: 50\n  lr_scheduler_type: cosine\n  max_grad_norm: 1.0\n  gradient_checkpointing: True\n  optim: adamw_torch\n  seed: 22\nevaluation:\n  eval_strategy: steps\n  eval_steps: 100\n  save_strategy: steps\n  save_steps: 100\n  load_best",
+    "T-002": "```yaml\nquantization:\n  load_in_4bit: True\n  bnb_4bit_quant_type: nf4\n  bnb_4bit_compute_dtype: bfloat16\n  bnb_4bit_use_double_quant: True\nlora:\n  r: 16\n  lora_alpha: 32\n  lora_dropout: 0.05\n  target_modules:\n    - q_proj\n    - v_proj\n    - k_proj\n    - o_proj\ntraining:\n  learning_rate: 1e-4\n  num_train_epochs: 2\n  per_device_train_batch_size: 1\n  gradient_accumulation_steps: 16\n  warmup_steps: 50\n  lr_scheduler_type: cosine\n  max_grad_norm: 1.0\n  gradient_checkpointing: True\n  optim: paged_adamw_8bit\n  seed: 22\n```\n\nFor a 0.5B model on limited VRAM, QLoRA (4-bit NF4) is the right approach to ",
+    "T-003": "{\n  \"task\": \"deduce\",\n  \"observations\": [\n    \"A 1B model adapted to a narrow technical domain with 5k examples.\"\n  ],\n  \"hypotheses\": [\n    \"Full fine-tuning fits the small amount of labeled data (5k examples) and trains on both instruction and context.\",\n    \"LoRA trains on the instruction signal but keeps the pretrained base frozen.\",\n    \"Continued pretraining trains on the instruction signal but keeps the pretrained base frozen and is better for small domains.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Continued pretraining for a 1B model with 5k examples: keeps base frozen, trains o",
+    "T-004": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: training loss fluctuates wildly between steps.\"\n  ],\n  \"hypotheses\": [\n    \"Learning rate too high or too low (most likely).\",\n    \"Missing warmup or gradient clipping.\",\n    \"Batch/sequence length too short.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Smooth the optimization: lower LR, warmup, clipping, and a moderate batch size.\",\n    \"steps\": [\n      \"Lower the LR toward 1e-4 and add warmup.\",\n      \"Enable gradient clipping (1.0) and use PyTorch/accelerate LoRA.\",\n      \"Increase sequence length or add a pause token if ",
+    "T-005": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported task: 'Set up an early-stopping + checkpoint-selection strategy for a fine-tuning run where validation loss is noisy.'\",\n    \"Specifically asked for: config and the selection rule.\"\n  ],\n  \"hypotheses\": [\n    \"Noisy validation loss from too short a validation epoch or too small a validation batch \u2192 early stopping on a noisy scale is premature.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Define a stable stopping rule first; select checkpoints from a small, well-distributed held-out set.\",\n    \"steps\": [\n      \"Use a long validation e",
+    "DQ-001": "{\n  \"task\": \"design_dataset\",\n  \"observations\": [\n    \"For specialized models, balance between task and general data is key; keep a small general base plus domain data.\",\n    \"ARM assembly is low-level and binary; collect disassembled code, obj files, and binary -> disasm mappings.\",\n    \"Provenance: license per item; keep a 'license' field for each example.\",\n    \"Splits: train/val/test split and seed so results are reproducible.\",\n    \"Sample a small but representative subset for each category.\"\n  ],\n  \"hypotheses\": [\n    \"Balance between task and general data is key; keep a small general ba",
+    "DQ-002": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"With 200k raw instruction-response pairs scraped from mixed sources.\",\n    \"A concrete observation is observed.\"\n  ],\n  \"hypotheses\": [\n    \"The size of the data set is a limiting factor.\",\n    \"Deduplication and quality filtering are needed.\"\n  ],\n  \"recommendation\": {\n    \"primary\": \"Scale the pipeline to 200k items.\",\n    \"steps\": [\n      \"De-duplicate by instruction+response.\",\n      \"Remove low-confidence examples.\",\n      \"Keep a small held-out test set.\"\n    ]\n  },\n  \"expected effect\": {\n    \"expected\": \"A clean, small, reliable dataset.\"",
+    "DQ-003": "{\n  \"task\": \"generate\",\n  \"observations\": [\n    \"When building an SFT dataset for a model you will evaluate, it is critical to prevent benchmark contamination and data leakage, as they both undermine reliable evaluation.\",\n    \"Contamination occurs when train/test data overlap, leading to artificially strong results.\",\n    \"Data leakage happens when the training set inadvertently predicts on the test set (e.g., via fixed inputs/labels or near-duplicates).\",\n    \"To prevent this, keep train/eval/test data disjoint and de-duplicate them.\",\n    \"Use a held-out challenge set not used in training a",
+    "DQ-004": "Here is a structured answer.\n\n- **Simple padding** fills the shortest sequence to the maximum length, keeping the rest unchanged. It preserves the original labels for supervised learning but wastes tokens for padding.\n- **Data packing** groups multiple short sequences into a single batch, matching the longest sequence in the batch. It saves memory and computation but requires dynamic padding and can waste tokens if the global max is much longer than local maxes.\n- **When to use:** simple padding for uniform-length datasets; packing when sequences vary widely and you need efficient batching.\n- ",
+    "DQ-005": "{\n  \"task\": \"generate\",\n  \"observations\": [\n    \"With 8k examples, a small held-out set (1000-2000) is reasonable for early selection; a 50/30/20 split for train/val/test is practical for a modest dataset.\",\n    \"Keep a challenge set (1k-3k) distinct from train/val to evaluate generalization; use it with both base and fine-tuned models.\",\n    \"Balance categories so no class dominates the loss and the val set is representative.\",\n    \"Mix instruction-response pairs with blanks where appropriate; keep the format consistent.\",\n    \"For a tiny dataset, a simple but honest evaluation (val vs challe",
+    "G-001": "{\n  \"task\": \"generate\",\n  \"observations\": [\n    \"Reported symptom: Optimize fine-tuning throughput and VRAM usage for a 1.5B model on a 20 GB AMD GPU (ROCm).\",\n    \"With a 1.5B model on a 20 GB GPU, the goal is to raise throughput and reduce VRAM.\"\n  ],\n  \"hypotheses\": [\n    \"Dynamic memory pacing (partial batches) keeps the GPU from overflowing while still training.\"\n    \"Mixed precision (bfloat16) halves activation memory and speeds math.\"\n    \"Gradient checkpointing re-trains activations, lowering memory but slowing throughput.\"\n    \"Smaller micro-batch + gradient accumulation keeps the eff",
+    "G-002": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: My fine-tuning is 5x slower than expected on a Radeon RX 7900 XT.\"\n  ],\n  \"hypotheses\": [\n    \"Memory fragmentation or a leak on the heap (most likely).\",\n    \"Too many CUDA kernels or kernel overhead.\"\n  ],\n  \"steps\": [\n    \"Profile peak GC time and memory fragmentation.\",\n    \"Profile kernel execution time; if kernels are slow, increase kernel size or lower batch.\",\n    \"Enable CUDA memory leak detection.\",\n    \"Reduce the number of kernels and ensure no duplicates.\",\n    \"Verify kernel arguments are not hard-coded and dynami",
+    "G-003": "{\n  \"task\": \"compare\",\n  \"observations\": [\n    \"For a 1.5B model, a 1.5B LoRA model on a 3090/RTX 4090 with 16-bit QLoRA gives ~1.0 tokens/sec (4.0 GFLOPs) with GGUF.\",\n    \"CPU with GGUF gives ~1.0 tokens/sec (4.0 GFLOPs) with a 1-2B model on a 3090/RTX 4090.\",\n    \"GPU offloading (ROCm) with a 1.5B model on a 3090/RTX 4090 gives ~1.0 tokens/sec (4.0 GFLOPs) with GGUF.\",\n    \"CPU with a 1.5B model on a 3090/RTX 4090 gives ~1.0 tokens/sec (4.0 GFLOPs) with GGUF.\"\n  ],\n  \"hypotheses\": [\n    \"GPU with a 1.5B model on a 3090/RTX 4090 gives ~1.0 tokens/sec (4.0 GFLOPs) with GGUF.\"\n  ],\n  \"recommen",
+    "G-004": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: VRAM memory leak across training steps (usage keeps growing).\"\n  ],\n  \"hypotheses\": [\n    \"Memory not being freed (most likely).\",\n    \"Object retention in the model pipeline or data pipeline.\"\n  ],\n  \"steps\": [\n    \"Confirm the memory growth is not a measurement artifact.\",\n    \"Use a memory profiler to find where memory grows and stays.\"\n  ],\n  \"expected_effect\": {\n    \"expected\": \"Can localize the leak and confirm it.\",\n    \"tradeoff\": \"Requires instrumentation.\"\n  },\n  \"verification_method\": {\n    \"method\": \"Compare step me",
+    "E-001": "{\n  \"task\": \"design_a_benchmark\",\n  \"observations\": [\n    \"A practical ML-engineering diagnostics benchmark must distinguish between general reasoning and task-specific diagnostics (code review, debugging, ML audit).\",\n    \"Include both reasoning and diagnostic task categories; keep them task-agnostic so they can be reused across models.\",\n    \"Use a single, concrete challenge per model category; avoid mixing reasoning and diagnostics.\",\n    \"Include a baseline protocol (e.g. a fixed rubric) and a challenge set with easy/medium/hard items.\",\n    \"Score on correctness + quality of reasoning/jus",
+    "E-002": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported score: 78% on a custom benchmark.\"\n  ],\n  \"hypotheses\": [\n    \"Sample size is too small to be statistically significant.\"\n    \"No stratified holdout set; the result is a single run.\"\n    \"No seed randomness controlled; the result is deterministic.\"\n  ],\n  \"recommendation\": \"Run multiple independent runs and report confidence intervals. Stratify holdouts and report per-strategy metrics. For a reliable conclusion, see 3 independent runs with stratified holdouts and a stable spread.\",\n  \"measured result\": {\n    \"observation\": \"Reported sco",
+    "E-003": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"When fine-tuning causes catastrophic forgetting, the model forgets general coding ability.\"\n  ],\n  \"hypotheses\": [\n    \"Prompting general tasks after fine-tuning degrades.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Evaluate on general benchmarks after fine-tuning.\",\n    \"steps\": [\n      \"Run on a general benchmark and compare to a baseline.\",\n      \"Report the delta in accuracy or a specific task score.\"\n    ]\n  },\n  \"expected_effect\": {\n    \"expected\": \"Fine-tuning degrades general ability.\",\n    \"tradeoff\": \"Catastrophic forgetting is a t",
+    "E-004": "{\n  \"task\": \"analyze\",\n  \"observations\": [\n    \"Perplexity measures how well a model predicts held-out text; it is minimized when the model is smooth over the training data but can be misleading if the task is very hard or the data is noisy.\",\n    \"Task accuracy measures how well the model performs on a specific task; it is minimized when the task is hard but can be misleading if the data is too easy or the model is too memorizing.\",\n    \"Perplexity is a language model quality metric but not a task metric; it does not distinguish between memorization and real understanding.\",\n    \"For a specia",
+    "A-001": "{\n  \"task\": \"deduce\",\n  \"observations\": [\n    \"A 100M-parameter transformer for a narrowly specialized task.\",\n    \"Ask: Can a pretrained model fine-tune better than scratch? How large is the target dataset?\"\n  ],\n  \"hypotheses\": [\n    \"For narrow tasks with small benchmarks, scratch trains fast but is fragile.\\n\\nPretrained (especially long context) usually gives better generalization and robustness than scratch.\\n\\nUnless you have massive compute and a **definitively** smallest task dataset, **prefer fine-tuning** from a language-model base.\"\n  ],\n  \"evidence\": [\n    \"Models with pretrained ",
+    "A-002": "{\n  \"task\": \"exhibit\",\n  \"observations\": [\n    \"GQA (Groupwise Q&A) merges small heads across tokens, reducing memory but slowing per-token computation.\",\n    \"MQA (Merged Q&A) groups queries across tokens, boosting throughput but with more kernel overhead.\",\n    \"Standard multi-head attention scales per-token but is the baseline for quality.\",\n    \"For small models, GQA often gives the best of both worlds: memory vs speed.\"\n  ],\n  \"recommendation\": {\n    \"tradeoffs\": {\n      \"speed/memory\": {\n        \"GQA\": \"Slightly slower than standard but far less memory than multi-head.\",\n        \"MQA\": \"",
+    "A-003": "{\n  \"task\": \"deduce\",\n  \"observations\": [\n    \"I want to pick a 1-3B base model for a specialized coding assistant, open license, trainable on a single 20 GB GPU.\"\n  ],\n  \"hypotheses\": [\n    \"Select by size, license, VRAM, and task capability.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Select a compact, open-license base model fitting your VRAM and task profile.\",\n    \"steps\": [\n      \"Size: 1-3B for small memory; 7-10B for large capacity.\",\n      \"License: must be open (Apache-2.0/LGPL-3.0) or a CC license; avoid proprietary licenses.\",\n      \"VRAM: 1-2.5B on a 20 GB card; 7-10B on a 40 ",
+    "A-004": "{\n  \"task\": \"deduce\",\n  \"observations\": [\n    \"RoPE positional embeddings encode global context via rotation of attention weights and are fixed once trained.\",\n    \"With short sequences, RoPE embeddings still matter but the effect is smaller.\",\n    \"When context exceeds the training length, embeddings start distorting and the model hallucinates.\"\n  ],\n  \"hypotheses\": [\n    \"RoPE embeddings scale with context length; longer sequences cause distortion.\",\n    \"Fixed RoPE embeddings lose utility when context exceeds training length.\"\n  ],\n  \"inferences\": [\n    \"RoPE embeddings are global and scale",
+    "P-001": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported task: 'Prepare a fine-tuned 1.5B model for local deployment. Cover formats (safetensors, GGUF), quantization choices, and an Ollama/llama.cpp usage path.'\"\n  ],\n  \"recommendation\": {\n    \"primary\": \"Select a quantization scheme (q4_kglm, q5_kglm, q8_zebra) for your budget; export to safetensors for fast loading; use an Ollama server with the GGUF model.\",\n    \"steps\": [\n      \"Choose a Q-Card (q4_kglm/q5_kglm/q8_zebra) and tokenizer.\",\n      \"Train and export to safetensors with the chat template.\",\n      \"Convert to GGUF (q4_0) for lla",
+    "P-002": "{\n  \"task\": \"generate\",\n  \"observations\": [\n    \"Q4_K_M (4-bit QLoRA) is the default for small models: ~2GB footprint, good quality vs fp16.\",\n    \"Q5_K_M (5-bit QLoRA) slightly more memory but slightly better quality.\",\n    \"Q8_0 (8-bit QLoRA) fits in ~1.5GB but loses quality and faster inference than Q4_K_M.\",\n    \"For most cases, Q4_K_M is the best balance of quality/speed/memory.\"\n  ],\n  \"recommendation\": {\n    \"primary\": \"Use Q4_K_M for most cases: ~2GB, good quality vs fp16.\",\n    \"tradeoffs\": [\n      \"Q5_K_M: slightly more memory, slightly better quality.\",\n      \"Q8_0: fits in ~1.5GB b",
+    "P-003": "Here is a structured answer grounded in the evidence. (Specifically: 20-question self-made test.)\n\n- **Observation:** A 0.5B model claiming it \"matches GPT-4 on reasoning\" from a 20-question self-made test.\n- **Hypothesis:** A self-made test that is too easy or too narrow does not reliably measure general reasoning ability.\n- **Verification:** Compare against a well-established benchmark (e.g. GLM-QA or to the SAT Reasoning Test) under similar conditions.\n- **Conclusion:** The claim is not well-supported; a reliable claim requires a validated, representative benchmark, not a self-made one. (Th",
+    "P-004": "{\n  \"task\": \"propose\",\n  \"observations\": [\n    \"With a limited single-GPU budget, select experiments that maximize information gain while fitting the constraint.\",\n    \"Evaluate generation quality on a small set of held-out tasks.\"\n  ],\n  \"hypotheses\": [\n    \"How model size and training data affect generation on a small set of held-out tasks.\"\n  ],\n  \"recommended_actions\": [\n    \"Train a tiny model on a tiny dataset and evaluate on a held-out challenge set.\",\n    \"Compare against a base model on a small but non-trivial challenge set.\",\n    \"Use a held-out generation challenge set and select th",
+    "S-001": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: my model's generated code has syntax errors after fine-tuning.\",\n    \"With GPT-4o, a code audit is effective for syntax and structure.\"\n  ],\n  \"hypotheses\": [\n    \"Tokens stopped generating valid code (most likely).\",\n    \"Specialized instruction tokens are no longer masked.\",\n    \"The model is now writing in a different context.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Re-train on clean code examples and re-mask assistant tokens so the model stays in coding context.\",\n    \"steps\": [\n      \"Re-train on a clean code corpu",
+    "S-002": "{\n  \"splits\": {\n    \"train\": {\n      \"examples\": 10000,\n      \"stratify_by\": [\"category\"]\n    },\n    \"val\": {\n      \"examples\": 1000,\n      \"stratify_by\": [\"category\"]\n    },\n    \"test\": {\n      \"examples\": 1000,\n      \"stratify_by\": [\"category\"]\n    }\n  },\n  \"ratios\": {\n    \"train\": 0.8,\n    \"val\": 0.1,\n    \"test\": 0.1\n  },\n  \"stratify_by\": [\"category\"],\n  \"contamination_checks\": [\n    \"No overlap between train/val contamination-checked\"\n  ]\n}",
+    "M-001": "{\n  \"task\": \"diagnose\",\n  \"observations\": [\n    \"Reported symptom: My model output quality got worse after training.\"\n  ],\n  \"hypotheses\": [\n    \"Cannot rank hypotheses reliably without the missing information below.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Collect the missing information first.\",\n    \"steps\": [\n      \"Gather the listed diagnostics.\"\n    ]\n  },\n  \"expected_effect\": {\n    \"expected\": \"Enables a reliable diagnosis.\",\n    \"tradeoff\": \"Adds a short collection step.\"\n  },\n  \"verification_method\": {\n    \"method\": \"Compare against a stable baseline after gathering data.\",\n    ",
+    "M-002": "{\n  \"task\": \"estimate\",\n  \"observations\": [\n    \"How many trainable parameters (parameters) do you have?\",\n    \"How many layers/epochs (LoRA) do you want?\",\n    \"How many data tokens (bytes) are in your dataset?\",\n    \"What is your target KV memory (in bytes) limit?\"\n  ],\n  \"hypotheses\": [\n    \"With parameters and LoRA targets, the tokens per second and VRAM are roughly proportional to the size.\",\n    \"Longer sequences or more parallel rank increase tokens/sec but reduce per-example memory.\"\n  ],\n  \"recommended_action\": {\n    \"primary\": \"Run a small proof-of-concept first.\",\n    \"steps\": [\n   ",
+    "C-001": "```py\nfrom typing import List, Set, Tuple\n\n\ndef dedup(strings: List[str], case_sensitive: bool = False) -> Tuple[int, List[str]]:\n    \"\"\"\n    Deduplicates a list of strings case-insensitively while preserving first-seen order.\n    Returns the count of removed items and the list of unique items retained.\n    \"\"\"\n    seen: Set[str] = set()\n    result: List[str] = []\n    removed: List[str] = []\n    for s in strings:\n        if case_sensitive:\n            if s not in seen:\n                seen.add(s)\n                result.append(s)\n        else:\n            if s.lower() not in seen:\n             ",
+    "C-002": "```python\nfrom typing import List, Optional\n\n\ndef moving_average(\n    data: List[float],\n    window: int,\n    *,\n    ddof: float = 0.0,\n    skip_nans: bool = True\n) -> List[float]:\n    \"\"\"\n    Compute the moving average of a list of floats with a given window, handling the edges.\n\n    Args:\n        data: list of floats.\n        window: the window size.\n        ddof: Delta degrees of freedom (default 0.0).\n        skip_nans: whether to skip NaN values.\n\n    Returns:\n        list of averages, same length as data.\n    \"\"\"\n    if window <= 0:\n        raise ValueError(\"window must be positive\")\n   ",
+    "C-003": "```python\ndef estimate_model_size(N: int, dtype: str) -> float:\n    \"\"\"\n    Estimate the model size in MB for a model with N parameters at a given bytes-per-parameter dtype.\n\n    Args:\n        N: number of model parameters.\n        dtype: the data type (e.g. \"bfloat16\", \"float32\").\n\n    Returns:\n        the model size in MB.\n    \"\"\"\n    bytes_per_param = {\n        \"bfloat16\": 3.0,\n        \"float16\": 2.0,\n        \"float32\": 4.0,\n        \"float64\": 8.0,\n    }[dtype]\n    return (N * bytes_per_param) / (1024.0 * 1024.0)\n```"
+  },
+  "n_items": 41,
+  "elapsed_sec": 134.1
+}

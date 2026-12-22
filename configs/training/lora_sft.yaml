@@ -1,0 +1,56 @@
+# GENESIS — LoRA SFT training configuration (as used for Genesis-1.7B)
+# Base model: Qwen/Qwen3-1.7B (Apache-2.0)
+# Hardware:   AMD Radeon RX 7900 XT 20GB (gfx1100), ROCm
+
+model:
+  name: Qwen/Qwen3-1.7B
+  max_seq_length: 1024
+  dtype: bfloat16
+  gradient_checkpointing: true
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+training:
+  learning_rate: 1.0e-4
+  num_train_epochs: 2.5
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 8   # effective batch = 16
+  warmup_steps: 30
+  lr_scheduler_type: cosine
+  max_grad_norm: 1.0
+  optim: adamw_torch
+  bf16: true
+  seed: 22
+
+evaluation:
+  eval_strategy: steps
+  eval_steps: 50
+  save_strategy: steps
+  save_steps: 50
+  save_total_limit: 3
+  load_best_model_at_end: true
+  metric_for_best_model: eval_loss
+  greater_is_better: false
+
+logging:
+  logging_steps: 5
+  report_to: []
+
+data:
+  train: datasets/genesis_sft_train.jsonl
+  val: datasets/genesis_sft_val.jsonl
+  format: messages            # system / user / assistant
+  loss_masking: assistant_only  # prompt tokens set to -100
+  chat_template: tokenizer    # thinking disabled to match inference
+
+notes:
+  - Chosen over full fine-tuning (risk of overfitting 760 examples / forgetting) and
+    QLoRA (not needed at 1.7B on 20GB; bf16 LoRA is cleaner on AMD/ROCm).
+  - Validate with a smoke test, a VRAM check, and a held-out comparison vs the base
+    model before scaling up.

@@ -1,0 +1,56 @@
+{
+  "project": "GENESIS",
+  "model_name": "GENESIS-1.7B",
+  "status": "SUCCESS — EXPERIMENTAL RELEASE (Level B)",
+  "completed_at": "2026-12-22T04:45:00CET",
+  "release": {
+    "hf_model_url": "https://huggingface.co/Twyx-22/Genesis-1.7B",
+    "hf_gguf_url": "https://huggingface.co/Twyx-22/Genesis-1.7B-GGUF",
+    "model_repo_sha": "ab910aaf",
+    "gguf_repo_sha": "fa154c50",
+    "public": true,
+    "remote_verified": true,
+    "remote_load_inference_test": "PASS"
+  },
+  "base_model": {
+    "id": "Qwen/Qwen3-1.7B",
+    "license": "Apache-2.0",
+    "selection_basis": "measured GenesisBench comparison (0.579 vs Qwen3-0.6B 0.510), 1-3B, 20GB-trainable"
+  },
+  "parameters": {
+    "total": 1755440128,
+    "lora_trained": 34865152,
+    "lora_pct": 1.99
+  },
+  "artifacts": {
+    "merged_safetensors_gb": 3.3,
+    "gguf": {"Q4_K_M": "1.1GB", "Q5_K_M": "1.2GB", "Q8_0": "1.8GB", "f16": "3.3GB"}
+  },
+  "dataset": {
+    "total_examples": 844,
+    "supervised_tokens": 150956,
+    "splits": {"train": 760, "val": 42, "test": 42},
+    "challenge_set": "GenesisBench (41 items, held out)",
+    "license": "Apache-2.0",
+    "provenance": "original authored + real local ELR experiments"
+  },
+  "training": {
+    "method": "LoRA SFT (PEFT r=32 alpha=64), bf16, assistant-only loss",
+    "steps": 120, "epochs": 2.5, "lr": 1e-4, "max_len": 1024, "seed": 22,
+    "train_loss": 0.9983, "val_loss": 0.0507,
+    "wallclock_sec": 303.9,
+    "device": "AMD Radeon RX 7900 XT 20GB gfx1100 (ROCm 10.2)"
+  },
+  "evaluation": {
+    "benchmark": "GenesisBench (41 items, 10 categories, deterministic scorer)",
+    "baseline_mean": 0.5937,
+    "trained_mean": 0.6394,
+    "delta_mean": 0.0457,
+    "target_skill_gains": {"missing_information": 0.400, "training_design": 0.129},
+    "coding_preserved": true
+  },
+  "tests": {"unit": "7/7 PASS", "gpu_qualification": "PASS", "export": "PASS",
+            "quantization_load": "PASS", "remote_verification": "PASS"},
+  "ambitious_target_10pt_overall": "NOT MET (target skills exceeded it: +13 to +40 pts)",
+  "deliverable_level": "B — Experimental Preview"
+}

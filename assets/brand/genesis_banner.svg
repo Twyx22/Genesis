@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="GENESIS banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="0.55" stop-color="#111A2E"/>
+      <stop offset="1" stop-color="#1A1030"/>
+    </linearGradient>
+    <linearGradient id="bAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3C5"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <style>
+      .wm { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: 10px; }
+      .tag { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 400; letter-spacing: 5px; }
+      .sub { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 400; letter-spacing: 2px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1280" height="360" fill="url(#bg)"/>
+  <!-- faint precision grid -->
+  <g stroke="#243147" stroke-width="1" opacity="0.5">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="640" y1="0" x2="640" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="960" y1="0" x2="960" y2="360"/>
+  </g>
+  <!-- mark -->
+  <g transform="translate(250,180)">
+    <g fill="none" stroke="url(#bAccent)" stroke-width="11" stroke-linecap="round">
+      <path d="M 0,-88 A 88,88 0 0 1 76.2,44"/>
+      <path d="M 52.8,68 A 88,88 0 0 1 -52.8,68"/>
+      <path d="M -76.2,44 A 88,88 0 0 1 -33.8,-81"/>
+    </g>
+    <rect x="-34" y="-34" width="68" height="68" rx="7"
+          transform="rotate(45)" fill="none" stroke="url(#bAccent)" stroke-width="9"/>
+    <circle cx="0" cy="0" r="12" fill="url(#bAccent)"/>
+  </g>
+  <!-- wordmark + tagline -->
+  <text class="wm" x="410" y="178" font-size="96" fill="#F5F7FB">GENESIS</text>
+  <text class="tag" x="416" y="232" font-size="22" fill="#9AA4B6">INTELLIGENCE FOR BUILDING INTELLIGENCE</text>
+  <text class="sub" x="416" y="286" font-size="18" fill="#5B6472">Independent AI Research  ·  Twyx22  ·  Specialized ML-Engineering Model</text>
+</svg>

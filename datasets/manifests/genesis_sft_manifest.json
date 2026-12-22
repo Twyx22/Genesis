@@ -1,0 +1,47 @@
+{
+  "total_examples": 844,
+  "splits": {
+    "train": 760,
+    "val": 42,
+    "test": 42,
+    "challenge": "benchmarks/genesisbench (independent, held out)"
+  },
+  "by_category": {
+    "gpu_infra": 91,
+    "dataset_engineering": 42,
+    "diagnostics": 347,
+    "coding": 7,
+    "evaluation": 56,
+    "missing_information": 120,
+    "experimental": 18,
+    "training_design": 55,
+    "architecture": 44,
+    "deployment": 52,
+    "french": 12
+  },
+  "by_mode": {
+    "DIAGNOSE": 525,
+    "DATA": 49,
+    "EVALUATE": 56,
+    "DESIGN": 40,
+    "TRAIN": 43,
+    "DEPLOY": 28,
+    "OPTIMIZE": 63,
+    "REVIEW": 36,
+    "RESEARCH": 4
+  },
+  "by_language": {
+    "en": 832,
+    "fr": 12
+  },
+  "approx_supervised_tokens": 150956,
+  "dedup_exact_removed": 2015,
+  "dedup_near_removed": 179,
+  "validation_dropped": {
+    "schema": 0,
+    "secret": 0,
+    "short": 0
+  },
+  "provenance": "Original content authored in the GENESIS project + real local ELR experiments. Apache-2.0.",
+  "license": "Apache-2.0"
+}

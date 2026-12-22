@@ -1,0 +1,39 @@
+# GENESIS — git ignore
+# Never version secrets, heavy artifacts, caches, checkpoints or venvs.
+
+# secrets / tokens
+*.pem
+*.key
+.env
+token
+stored_tokens
+.hf_token
+
+# heavy model artifacts (published to HF, not git)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# run / training artifacts
+runs/
+release/
+checkpoint*/
+outputs/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# caches
+.cache/
+logs/*.log
+*.log
+
+# OS / editor
+.DS_Store

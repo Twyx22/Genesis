@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" role="img" aria-label="GENESIS logo">
+  <defs>
+    <linearGradient id="gAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3C5"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <style>
+      .wm { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; letter-spacing: 6px; }
+      .tag { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 400; letter-spacing: 3.2px; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="220" fill="#0B1020"/>
+  <g transform="translate(110,110)">
+    <g fill="none" stroke="url(#gAccent)" stroke-width="9" stroke-linecap="round">
+      <path d="M 0,-78 A 78,78 0 0 1 67.5,39"/>
+      <path d="M 47,60 A 78,78 0 0 1 -47,60"/>
+      <path d="M -67.5,39 A 78,78 0 0 1 -30,-72"/>
+    </g>
+    <rect x="-30" y="-30" width="60" height="60" rx="6"
+          transform="rotate(45)" fill="none" stroke="url(#gAccent)" stroke-width="7"/>
+    <circle cx="0" cy="0" r="10" fill="url(#gAccent)"/>
+    <g stroke="#22D3C5" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="-104" x2="0" y2="-92"/>
+      <line x1="90" y1="52" x2="79" y2="46"/>
+      <line x1="-90" y1="52" x2="-79" y2="46"/>
+    </g>
+  </g>
+  <text class="wm" x="235" y="118" font-size="72" fill="#F5F7FB">GENESIS</text>
+  <text class="tag" x="238" y="156" font-size="16" fill="#8A94A6">INTELLIGENCE FOR BUILDING INTELLIGENCE</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "project": "GENESIS",
+  "technical_name": "Genesis",
+  "creator": "Matthieu Simon / Twyx22",
+  "category": "Specialized AI Engineering Language Model",
+  "signature": "Intelligence for building intelligence.",
+  "status": "IN_PROGRESS",
+  "started_at": "2026-12-22T03:30:00CET",
+  "environment": {
+    "os": "Arch Linux (kernel 7.3.10-rt2-arch1-1-rt)",
+    "cpu": "AMD Ryzen 5 9600X 6C/12T",
+    "ram_gb": 30,
+    "gpu": "AMD Radeon RX 7900 XT 20GB gfx1100 (Navi 31 / RDNA3)",
+    "secondary_gpu": "Radeon 610M gfx1036 (unused)",
+    "rocm": "10.2 (python-pytorch-opt-rocm), PyTorch 2.16.0, HIP 7.17.0",
+    "python": "3.14",
+    "disk_free_gb": 333
+  },
+  "huggingface": {
+    "auth_user": "Twyx-22",
+    "write_access": true,
+    "target_models": ["Twyx-22/Genesis-1.7B", "Twyx-22/Genesis-1.7B-GGUF"],
+    "verified": true
+  },
+  "base_model_selection": {
+    "selected": "Qwen/Qwen3-1.7B",
+    "candidates": ["Qwen/Qwen3-1.7B", "Qwen/Qwen3-0.6B"],
+    "basis": "GenesisBench baseline comparison + Apache-2.0 license + 20GB trainability"
+  },
+  "dataset": {
+    "total_examples": 844,
+    "approx_supervised_tokens": 151000,
+    "splits": {"train": 760, "val": 42, "test": 42},
+    "challenge_set": "benchmarks/genesisbench (41 items, held out)",
+    "license": "Apache-2.0",
+    "provenance": "original authored + real local ELR experiments"
+  },
+  "benchmark": {
+    "name": "GenesisBench",
+    "items": 41,
+    "categories": 10,
+    "scoring": "deterministic validators + element coverage + anchors"
+  },
+  "baselines": {
+    "Qwen/Qwen3-1.7B": 0.5791,
+    "Qwen/Qwen3-0.6B": 0.5095
+  },
+  "training": {
+    "method": "LoRA SFT (PEFT r=32 alpha=64)",
+    "precision": "bf16",
+    "max_len": 1024,
+    "epochs": 2.5,
+    "lr": 1e-4,
+    "effective_batch": 16,
+    "steps": 120,
+    "device": "RX 7900 XT",
+    "run_dir": "runs/genesis-lora"
+  },
+  "files": {
+    "decisions": "docs/DECISIONS.md",
+    "experiments": "reports/EXPERIMENTS.jsonl",
+    "baseline": "reports/BASELINE_qwen3_1.7b.json",
+    "dataset_manifest": "datasets/manifests/genesis_sft_manifest.json"
+  }
+}

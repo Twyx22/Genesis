@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genesis-ml"
+version = "0.1.0"
+description = "GENESIS — a compact, specialized language model for machine-learning engineering (Experimental Intelligence)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Matthieu Simon / Twyx22" }]
+keywords = ["machine-learning", "fine-tuning", "llm", "ml-engineering", "evaluation"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.1",
+  "transformers>=4.40",
+  "peft>=0.10",
+  "accelerate>=0.28",
+  "datasets>=2.18",
+  "safetensors>=0.4",
+  "huggingface_hub>=0.22",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pyyaml"]
+
+[tool.setuptools]
+packages = [
+  "genesis",
+  "genesis.data",
+  "genesis.experiments",
+  "genesis.training",
+  "genesis.evaluation",
+  "genesis.export",
+  "genesis.release",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
