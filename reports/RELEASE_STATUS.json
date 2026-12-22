@@ -6,6 +6,7 @@
   "release": {
     "hf_model_url": "https://huggingface.co/Twyx-22/Genesis-1.7B",
     "hf_gguf_url": "https://huggingface.co/Twyx-22/Genesis-1.7B-GGUF",
+    "github_url": "https://github.com/Twyx22/Genesis",
     "model_repo_sha": "ab910aaf",
     "gguf_repo_sha": "fa154c50",
     "public": true,

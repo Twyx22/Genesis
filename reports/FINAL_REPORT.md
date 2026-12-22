@@ -23,7 +23,7 @@ Independent AI Research by Twyx22 (Matthieu Simon).
 | **URL Hugging Face (vérifiée)** | https://huggingface.co/Twyx-22/Genesis-1.7B |
 | **URL quantifications (vérifiée)** | https://huggingface.co/Twyx-22/Genesis-1.7B-GGUF |
 | URL dataset | *non publié séparément* — provenance détaillée dans `DATASET_CARD.md` (données originales Apache-2.0) |
-| URL GitHub | voir §9 (code local complet ; dépôt GitHub préparé) |
+| URL GitHub | https://github.com/Twyx22/Genesis (public, branche `master`, commit `d01ddae`) |
 | Modèle de base | `Qwen/Qwen3-1.7B` (Apache-2.0) |
 | Nombre de paramètres | **1 755 440 128** (total) ; **34 865 152** LoRA entraînés (1,99 %) |
 | Taille des poids (fusionné) | **3,3 Go** safetensors (bf16) |
@@ -176,7 +176,7 @@ print(tok.decode(out[0][ids.input_ids.shape[1]:], skip_special_tokens=True))
   ELR sont réellement mesurés mais sur de très petites tâches.
 - **GGUF** : le template de pensée Qwen3 fuit légèrement en brut llama.cpp
   (`[Start thinking]`) si on n'utilise pas le chat template exact — documenté.
-- **GitHub** : code source local complet ; dépôt distant à créer/étendre (§36).
+- **GitHub** : code source publié sur https://github.com/Twyx22/Genesis.
 
 ## 10. Ce qui est réellement accompli (vs non)
 
@@ -184,8 +184,7 @@ print(tok.decode(out[0][ids.input_ids.shape[1]:], skip_special_tokens=True))
 scientifique (avant/après, scorer déterministe) · ✅ Export + quantifications testées ·
 ✅ **Publié en public et vérifié à distance** · ✅ Documentation professionnelle ·
 ✅ Identité visuelle · ✅ Tests · ✅ Pipeline reproductible.
-⚠️ Objectif +10 pts sur moyenne générale non atteint (compétences ciblées : oui) ·
-⚠️ Dépôt GitHub distant à initialiser.
+⚠️ Objectif +10 pts sur moyenne générale non atteint (compétences ciblées : oui).
 
 ---
 **GENESIS — Intelligence for building intelligence.**
